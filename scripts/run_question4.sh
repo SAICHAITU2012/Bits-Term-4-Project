@@ -5,7 +5,7 @@ ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT_DIR" || exit 1
 
 mkdir -p Question4
-out="Question4/command_output.txt"
+out="Question4/terminal_log.txt"
 
 {
   echo "Question 4 - File Access and I/O Investigation"
@@ -35,4 +35,3 @@ out="Question4/command_output.txt"
   echo "Command: ulimit -a"
   ulimit -a
 } 2>&1 | tee "$out"
-

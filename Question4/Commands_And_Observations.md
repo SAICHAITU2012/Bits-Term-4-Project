@@ -1,4 +1,13 @@
-# Question 4 - Commands, Outputs, and Observations
+# Question 4 - File I/O Worksheet
 
-Run `bash scripts/run_question4.sh`, paste your outputs here, and add 1-2 sentence observations after each command.
+Run:
 
+```bash
+bash scripts/run_question4.sh
+```
+
+Use `Question4/terminal_log.txt` to document file descriptors, redirection, and resource limits.
+
+## Command Log
+
+Paste command outputs and write short observations.

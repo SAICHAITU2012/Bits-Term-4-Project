@@ -5,7 +5,7 @@ ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT_DIR" || exit 1
 
 mkdir -p Question2
-out="Question2/command_output.txt"
+out="Question2/terminal_log.txt"
 
 {
   echo "Question 2 - Secure Project Workspace Setup"
@@ -43,4 +43,3 @@ out="Question2/command_output.txt"
   echo "Command: find project_workspace -maxdepth 2 -ls"
   find project_workspace -maxdepth 2 -ls
 } | tee "$out"
-

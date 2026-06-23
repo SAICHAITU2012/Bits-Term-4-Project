@@ -6,7 +6,7 @@ cd "$ROOT_DIR" || exit 1
 
 mkdir -p Question3
 workdir="Question3/link_lab"
-out="$ROOT_DIR/Question3/command_output.txt"
+out="$ROOT_DIR/Question3/terminal_log.txt"
 rm -rf "$workdir"
 mkdir -p "$workdir"
 
@@ -50,4 +50,3 @@ mkdir -p "$workdir"
   echo "Command: cat symlink.txt"
   cat symlink.txt
 } 2>&1 | tee "$out"
-

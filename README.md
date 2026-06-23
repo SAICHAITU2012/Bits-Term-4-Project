@@ -1,10 +1,10 @@
 # Bits-Term-4-Project
 
-BITS Graded Assignment - Modules 1-4
+Linux CLI Lab Submission Template
 
-This repository is a starter structure for the Linux command line graded assignment. Each student should run the commands in their own Linux lab environment, add their own outputs, add their own screenshots, complete the reports, and submit their own public GitHub repository link.
+This repository gives a clean starting layout for the BITS graded lab. It is intentionally not a finished submission. Each student should execute the commands in their own lab session, record their own terminal output, attach their own screenshots, and complete the reports using their own observations.
 
-## Folder Structure
+## Layout
 
 ```text
 Question1/
@@ -15,14 +15,13 @@ Question5/
 scripts/
 ```
 
-Each question folder contains:
+Each question folder includes:
 
-- commands and observations file
-- required report file
-- screenshot folder
-- space for command output and created files
+- a worksheet for commands, outputs, and observations
+- the report file requested in the assignment
+- a screenshot folder
+- space for generated lab files
 
-## Important
+## Student Responsibility
 
-Do not submit copied outputs or copied screenshots from another student. Run the commands yourself and use your own results.
-
+Use this as a template only. Replace the template notes with your own command outputs, screenshots, and explanations before submitting.

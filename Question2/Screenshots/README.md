@@ -1,2 +1,1 @@
-Add your Question 2 screenshots here.
-
+Place screenshots for workspace creation, file listing, chmod, ownership, and umask here.

@@ -1,4 +1,13 @@
-# Question 5 - Commands, Outputs, and Observations
+# Question 5 - Storage Assessment Worksheet
 
-Run `bash scripts/run_question5.sh`, paste your outputs here, and add 1-2 sentence observations after each command.
+Run:
 
+```bash
+bash scripts/run_question5.sh
+```
+
+Use `Question5/terminal_log.txt` to record storage devices, disk usage, inode usage, and health observations.
+
+## Command Log
+
+Paste outputs and add your explanation after each command.

@@ -5,7 +5,7 @@ ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT_DIR" || exit 1
 
 mkdir -p Question1
-out="Question1/command_output.txt"
+out="Question1/terminal_log.txt"
 
 {
   echo "Question 1 - Linux Environment Verification"
@@ -31,4 +31,3 @@ out="Question1/command_output.txt"
   echo "Command: ping -c 4 google.com"
   ping -c 4 google.com
 } | tee "$out"
-

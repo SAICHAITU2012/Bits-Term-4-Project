@@ -5,7 +5,7 @@ ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT_DIR" || exit 1
 
 mkdir -p Question5
-out="Question5/command_output.txt"
+out="Question5/terminal_log.txt"
 
 {
   echo "Question 5 - Storage Health Assessment and Documentation"
@@ -35,4 +35,3 @@ out="Question5/command_output.txt"
 
 echo
 echo "Open the report with: vi Question5/Storage_Assessment_Report.txt"
-
