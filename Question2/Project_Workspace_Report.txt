@@ -1,0 +1,16 @@
+Question 2 - Secure Project Workspace Setup
+
+Directory Structure Created:
+
+Files Created:
+
+Permissions Before Modification:
+
+Permissions After Modification:
+
+Ownership Details:
+
+Umask Value Used:
+
+Explanation:
+

@@ -1,0 +1,16 @@
+Question 3 - File System and Link Analysis
+
+Files Created:
+
+Inode Numbers:
+
+Metadata Collected:
+
+Hard Link Comparison:
+
+Symbolic Link Comparison:
+
+Effect Of Deleting Original File:
+
+Conclusion:
+

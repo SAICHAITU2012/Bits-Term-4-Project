@@ -1,0 +1,14 @@
+Question 4 - File Access and I/O Investigation
+
+Open Files Identified:
+
+File Descriptor Observations:
+
+Output Redirection Result:
+
+Error Redirection Result:
+
+Resource Limits Observed:
+
+Technical Observations:
+

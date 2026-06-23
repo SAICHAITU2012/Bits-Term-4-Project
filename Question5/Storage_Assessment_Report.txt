@@ -1,0 +1,14 @@
+Question 5 - Storage Health Assessment and Documentation
+
+Available Storage Devices:
+
+Mounted File Systems:
+
+Disk Usage Statistics:
+
+Inode Utilization:
+
+Storage Health Observations:
+
+Recommendations:
+

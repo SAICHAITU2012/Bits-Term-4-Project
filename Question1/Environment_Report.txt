@@ -1,0 +1,16 @@
+Question 1 - Linux Environment Verification
+
+Username:
+
+Groups:
+
+Current Shell:
+
+Current Working Directory:
+
+Workspace Files:
+
+Network Connectivity:
+
+Brief Observations:
+
